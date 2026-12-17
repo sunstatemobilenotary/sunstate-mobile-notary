@@ -71,33 +71,22 @@ collections:
         name: "pricing"
         file: "src/data/pricing.json"
         fields:
-          - label: "Services"
-            name: "services"
+          - { label: "Notarial Act Fee", name: "notarialFee", widget: "string" }
+          - label: "Documents Notarized"
+            name: "documents"
+            widget: "list"
+            field: { label: "Document", name: "document", widget: "string" }
+          - label: "Fee Categories"
+            name: "categories"
             widget: "list"
             fields:
-              - { label: "Service Name", name: "name", widget: "string" }
-              - { label: "Price", name: "price", widget: "string" }
-              - { label: "Description", name: "description", widget: "text" }
-              - { label: "Notes", name: "notes", widget: "text", required: false }
-          - label: "Travel Fees"
-            name: "travelFees"
-            widget: "object"
-            fields:
-              - { label: "Base Radius", name: "baseRadius", widget: "string" }
-              - { label: "Per Mile Fee", name: "perMile", widget: "string" }
-              - { label: "Notes", name: "notes", widget: "text" }
-          - label: "Payment Methods"
-            name: "paymentMethods"
-            widget: "list"
-            field: { label: "Method", name: "method", widget: "string" }
-          - label: "Deposits"
-            name: "deposits"
-            widget: "object"
-            fields:
-              - { label: "Required", name: "required", widget: "boolean" }
-              - { label: "Amount", name: "amount", widget: "string" }
-              - { label: "Refundable", name: "refundable", widget: "boolean" }
-              - { label: "Notes", name: "notes", widget: "text" }
+              - { label: "Category Title", name: "title", widget: "string" }
+              - label: "Items"
+                name: "items"
+                widget: "list"
+                fields:
+                  - { label: "Name", name: "name", widget: "string" }
+                  - { label: "Price", name: "price", widget: "string" }
 
   - name: "faq"
     label: "FAQ"

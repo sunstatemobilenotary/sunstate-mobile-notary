@@ -21,7 +21,7 @@
     "google": ""
   },
   "credentials": {
-    "commission": "[PLACEHOLDER: Florida Notary Commission Number]",
+    "commission": "HH 729374",
     "bondedInsured": true,
     "backgroundChecked": true,
     "certifications": ""

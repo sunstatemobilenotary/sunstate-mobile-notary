@@ -34,15 +34,12 @@ Sunstate Mobile Notary provides notary public services in accordance with Florid
 - Appointments are confirmed only after we acknowledge your request
 - We reserve the right to refuse service for any lawful reason
 - Cancellations should be made at least [PLACEHOLDER: e.g., 24 hours] in advance
-- Deposits paid for mobile appointments are non-refundable if you cancel within [PLACEHOLDER: e.g., 24 hours] of the scheduled time
 
 ## Fees and Payment
 
 - Notary fees are set in accordance with Florida state law
 - Mobile service fees compensate for travel time and mileage
 - Payment is due at time of service unless other arrangements have been made
-- Deposits may be required to secure mobile appointments
-- We accept [list payment methods]
 
 ## Client Responsibilities
 
